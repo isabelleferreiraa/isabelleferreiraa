@@ -312,7 +312,7 @@ O desenvolvimento envolve práticas de **Engenharia de Software, colaboração e
 
 | Instituição | Curso |
 |:---:|:---|
-| **FIAP** | Qualificação Profissional em Análise de Sistemas e Prototipação Web — Selo Prata |
+| **FIAP** | Qualificação Profissional em Análise de Sistemas e Prototipação Web |
 | **FIAP** | Nano Course: Engenharia de Software |
 | **FIAP** | Nano Course: Python Development |
 | **FIAP** | Nano Course: Front-end |
